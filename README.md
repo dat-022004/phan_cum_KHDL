@@ -1,4 +1,6 @@
-# Phân loại sinh viên theo thế mạnh môn học
+# Phân nhóm sinh viên theo thế mạnh môn học
+
+Link You tube : https://youtu.be/SWimWJ8dauo?si=uW4bQ8ZmCbDrVkaw
 
 ## Giới thiệu đề tài
 Đề tài này xây dựng một chương trình Python để phân loại sinh viên theo thế mạnh học tập dựa trên điểm trung bình của các nhóm môn học. Chương trình đọc dữ liệu điểm từ Google Sheets hoặc file Excel, xử lý dữ liệu, tính điểm trung bình theo từng nhóm môn và xuất kết quả ra các file Excel riêng.
